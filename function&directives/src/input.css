@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+@layer base {
+  h1 {
+    /* font-size: 2rem;
+    color: red; */
+    /* or */
+    @apply text-5xl text-red-500;
+  }
+
+  h2 {
+    /* font-size: 3rem;
+    color: green; */
+    /* or */
+    @apply text-4xl text-green-600;
+  }
+}
+
+@layer components {
+  .btn-blue {
+    @apply bg-green-200 px-5 py-3 rounded-2xl font-bold text-black hover:bg-green-700 transition;
+  }
+}

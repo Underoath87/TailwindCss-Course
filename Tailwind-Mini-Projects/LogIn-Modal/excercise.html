@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          fontFamily: {
+            sans: ['Mulish', 'sans serif'],
+            mono: ['Rokkitt', 'monospace'],
+          },
+        },
+      };
+    </script>
+  </head>
+  <body>
+    <!-- Global Container -->
+    <div class="flex items-center justify-center min-h-screen bg-rose-200">
+      <!-- Card Container -->
+      <div
+        class="relative bg-white flex flex-col space-y-10 m-6 md:flex-row md-space-x-4 md:m-0 md:space-y-0 shadow-lg rounded-lg"
+      >
+        <!-- left side -->
+        <div class="p-6 md:p-20">
+          <!-- top content -->
+          <h2 class="text-4xl font-bold font-mono mb-5">Log In</h2>
+          <p class="max-w-sm text-gray-500 font-sans font-light mb-12">
+            Log in to your account to upload or download pictures videos or
+            music
+          </p>
+          <input
+            type="text"
+            placeholder="Enter your email address"
+            class="border w-full p-6 border-gray-400 rounded-lg placeholder:font-light placeholder:font-mono"
+          />
+
+          <!-- mid content -->
+          <div class="flex flex-col md:flex-row justify-between items-center space-y-6 mt-6 md:space-y-0">
+            <p class="font-light text-cyan-800 hover:cursor-pointer hover:text-cyan-500">Forgot Password</p>
+
+            <button class="group bg-cyan-600 w-full flex p-6 rounded-lg items-center justify-center gap-x-6 text-white font-bold md:w-auto px-9 shadow-sm hover:bg-cyan-900 hover:cursor-pointer hover:-translate-y-0.5  transform duration-200"
+              <span>Next</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="w-7 group-hover:-rotate-90 transform transition duration-200"
+                viewBox="0 0 24 24"
+                stroke-width="1.5"
+                stroke="#ffffff"
+                fill="none"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                <line x1="5" y1="12" x2="19" y2="12" />
+                <line x1="13" y1="18" x2="19" y2="12" />
+                <line x1="13" y1="6" x2="19" y2="12" />
+              </svg>
+            </button>
+          </div>
+
+          <!-- border -->
+           <div class="mt-12 border border-gray-300 font-light"></div>
+
+           <!-- bottom content -->
+            <p class="text-center py-6 font-thin text-md text-gray-600">or log in with</p>
+
+            <!-- Bottom Button Container -->
+             <div class="flex flex-col space-y-6 md:flex-row md:space-y-0 md:space-x-4">
+                <button class="flex items-center justify-center border border-gray-500 rounded-lg py-2 gap-x-3 w-full shadow-sm hover:shadow-lg hover:cursor-pointer hover:-translate-y-0.5  transition duration-200 md:w-1/2">
+                    <img src="Images/facebook.png" alt="" class="w-9">
+                    <span class="text-sm font-bold text-gray-500" font-bold text-gray-500>Facebook</span>
+                </button>
+
+                <button class="flex items-center justify-center border border-gray-500 rounded-lg py-2 gap-x-3 w-full shadow-sm hover:shadow-lg hover:cursor-pointer hover:-translate-y-0.5  transition duration-200 md:w-1/2">
+                    <img src="Images/google.png" alt="" class="w-9">
+                    <span class="text-sm font-bold text-gray-500">Google</span>
+                </button>
+             </div>
+
+             <!-- close button -->
+              <div class="group absolute top-4 right-4 bg-gray-300 rounded-full p-1 md:bg-white hover:cursor-pointer transform duration-200">
+                 <svg
+              xmlns="http://www.w3.org/2000/svg"
+              class="w-6 h-6 text-black group-hover:text-gray-600 group-hover:-rotate-45 duration-200"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              fill="none"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+              <line x1="18" y1="6" x2="6" y2="18" />
+              <line x1="6" y1="6" x2="18" y2="18" />
+            </svg>
+              </div>
+
+         
+
+
+         
+        </div>
+
+        <!-- right side -->
+        <img src="Images/image.jpg" alt="" class="w-[430px] hidden md:block" />
+      </div>
+    </div>
+  </body>
+</html>

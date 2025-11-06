@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Product Modal</title>
+  </head>
+  <body>
+    <!-- Global Container -->
+    <div class="flex items-center justify-center bg-slate-300 min-h-screen">
+      <!-- Card Container -->
+      <div
+        class="flex flex-col p-6 m-3 space-y-10 bg-white md:flex-row md:space-y-0 md:m-0 md:space-x-10 rounded-2xl shadow-2xl"
+      >
+        <!-- Image -->
+        <div>
+          <img
+            src="images/headphone.png"
+            alt=""
+            class="w-60 mx-auto hover:scale-105 duration-200"
+          />
+        </div>
+
+        <!-- Content Container -->
+        <div class="flex flex-col space-y-6">
+          <!-- Label Container -->
+          <div class="flex flex-col items-center mb-4 md:items-start">
+            <div class="py-1 px-3 bg-black text-white rounded-full text-sm">
+              Free Shipping
+            </div>
+          </div>
+
+          <!-- Title Container -->
+          <div class="max-w-sm text-2xl text-center font-medium md:text-left">
+            Razer Kraken Kitty Edt Gaming Headset Quartz
+          </div>
+
+          <!-- Price Container -->
+          <div class="flex flex-col gap-y-3 md:text-left text-center">
+            <p class="line-through">$799</p>
+            <p class="text-5xl font-bold">$599</p>
+            <p class="text-sm font-light text-gray-600">
+              This offer is valid until April 3rd or as long as stock
+            </p>
+          </div>
+
+          <!-- Button Container -->
+
+          <!-- weight  -->
+          <div class="group">
+            <button
+              class="bg-blue-700 w-full text-white rounded-lg border-b-8 border-b-blue-700 transition-all duration-200 group-hover:border-t-8 group-hover:border-t-blue-700 group-hover:border-b-0"
+            >
+              <div class="px-8 py-4 bg-blue-500 rounded-lg">Add to Cart</div>
+            </button>
+          </div>
+
+          <!-- Stock -->
+          <div class="flex items-center space-x-3 group">
+            <div
+              class="bg-yellow-600 rounded-full w-4 h-4 group-hover:animate-ping"
+            ></div>
+            <p class="text-sm text-gray-700">50+ pcs. in stock</p>
+          </div>
+
+          <!-- Bottom Container -->
+          <div
+            class="flex flex-col space-y-4 md:space-y-0 md:flex-row md:space-x-3"
+          >
+            <!-- weight -->
+            <button
+              class="flex items-center justify-center border-2 px-5 py-3 space-x-3 border-gray-500 rounded-lg hover:-translate-y-1 transition-all duration-200 hover:shadow-2xl"
+            >
+              <img src="images/weight.png" alt="" class="w-8" />
+              <span class="">Add to Cart</span>
+            </button>
+
+            <!-- heart -->
+            <button
+              class="flex items-center justify-center border-2 px-5 py-3 gap-x-3 border-gray-500 rounded-lg hover:-translate-y-1 transition-all duration-200 hover:shadow-2xl"
+            >
+              <img src="images/heart.png" alt="" class="w-8" />
+              <span class="">Add to wishlist</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
